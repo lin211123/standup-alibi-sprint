@@ -2,13 +2,16 @@
 
 Writes one line — the funniest excuse for missing the morning standup
 that the authors could come up with — to /output/entry.txt, where the
-make.fun harness reads it. The text is 109 characters, inside the
+make.fun harness reads it. The text is 122 characters, inside the
 competition gate of 1-180 UTF-8 characters.
+
+Second submission: the line was replaced after the first round with a
+smart-alarm twist aimed at the judge model's sense of humour.
 """
 
 import os
 
-ENTRY = "Sorry I missed standup \u2014 mine happened horizontally, in bed, with my eyes closed, and it was very productive."
+ENTRY = "Sorry I missed standup \u2014 my smart alarm analyzed my dreams, decided the standup was in one of them, and marked me present."
 
 
 def main():
